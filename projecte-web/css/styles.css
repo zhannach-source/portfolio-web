@@ -1,0 +1,82 @@
+/* ===== Variables i estils base ===== */
+:root{--fosc:#0f172a;--primari:#1b9aaa;--clar:#f1f5f9;--text:#1e293b;--vora:#cbd5e1}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Arial,sans-serif;line-height:1.6;color:var(--text);background:var(--clar);display:flex;flex-direction:column;min-height:100vh}
+img{max-width:100%;height:auto;display:block}
+a{color:#0b6e7a}
+h1,h2,h3{line-height:1.2;color:var(--fosc)}
+.contenidor{width:100%;max-width:1000px;margin:0 auto;padding:0 1rem}
+main{flex:1;padding-top:1.5rem;padding-bottom:2rem}
+.salta{position:absolute;left:-999px}
+.salta:focus{left:0;background:#fff;padding:.5rem;z-index:10}
+
+/* ===== Capçalera i menú (Flexbox) ===== */
+.capcalera{background:var(--fosc)}
+.barra{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding-top:.8rem;padding-bottom:.8rem}
+.logo{color:#fff;font-weight:700;font-size:1.3rem;text-decoration:none}
+.logo span{color:var(--primari)}
+.menu{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.menu a{display:block;color:#e2e8f0;text-decoration:none;padding:.5rem .9rem;border-radius:6px}
+.menu a:hover,.menu a:focus{background:var(--primari);color:#fff;outline:2px solid #fff}
+.menu a.actiu{border-bottom:3px solid var(--primari)}
+
+/* ===== Layout principal + lateral ===== */
+.columnes{display:flex;gap:1.5rem}
+.principal{flex:3}
+.lateral{flex:1;background:#fff;border:1px solid var(--vora);border-radius:8px;padding:1rem;align-self:flex-start}
+.targeta{background:#fff;border:1px solid var(--vora);border-radius:8px;padding:1rem 1.2rem;margin-bottom:1rem}
+.hero{background:linear-gradient(135deg,var(--fosc),#134e5e);color:#fff;border-radius:10px;padding:2.5rem 1.5rem;margin-bottom:1.5rem}
+.hero h1{color:#fff;margin-top:0}
+.boto{display:inline-block;background:var(--primari);color:#fff;border:0;border-radius:6px;padding:.7rem 1.4rem;font-size:1rem;text-decoration:none;cursor:pointer}
+.boto:hover,.boto:focus{background:#0f766e;outline:3px solid #99f6e4}
+
+/* ===== Galeria (Flexbox) ===== */
+.galeria{display:flex;flex-wrap:wrap;gap:1rem}
+.foto{position:relative;flex:1 1 30%;min-width:200px;margin:0;overflow:hidden;border-radius:8px}
+.foto img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .4s}
+.foto figcaption{position:absolute;inset:auto 0 0 0;background:rgba(15,23,42,.75);color:#fff;padding:.5rem;text-align:center;opacity:0;transition:opacity .3s}
+.foto:hover img{transform:scale(1.1)}
+.foto:hover figcaption{opacity:1}
+
+/* ===== Taula ===== */
+.taula-wrap{overflow-x:auto}
+.taula{width:100%;border-collapse:collapse;background:#fff}
+.taula caption{text-align:left;font-weight:700;padding:.5rem 0}
+.taula th,.taula td{border:1px solid var(--vora);padding:.7rem;text-align:left}
+.taula thead th{background:var(--fosc);color:#fff}
+.taula tbody tr:nth-child(even){background:#f8fafc}
+.taula tbody tr:hover{background:#ccfbf1}
+
+/* ===== Formulari ===== */
+.formulari{max-width:600px;background:#fff;border:1px solid var(--vora);border-radius:8px;padding:1.2rem}
+.camp{display:flex;flex-direction:column;margin-bottom:1rem}
+label{font-weight:600;margin-bottom:.3rem}
+input,textarea{font:inherit;padding:.6rem;border:2px solid var(--vora);border-radius:6px}
+input:focus,textarea:focus{outline:none;border-color:var(--primari);box-shadow:0 0 0 3px #99f6e4}
+input:user-invalid,textarea:user-invalid{border-color:#dc2626;background:#fef2f2}
+input:user-valid,textarea:user-valid{border-color:#16a34a}
+.req{color:#dc2626}
+.avis{background:#fef9c3;padding:.7rem;border-radius:6px}
+#resultat{color:#166534;font-weight:600}
+
+/* ===== Peu ===== */
+.peu{background:var(--fosc);color:#cbd5e1;padding:1rem 0;text-align:center}
+.peu p{margin:.2rem 0}
+.peu a{color:#5eead4}
+
+/* ===== Responsive: tauleta ===== */
+@media (max-width:768px){
+  .barra{flex-direction:column;gap:.5rem}
+  .columnes{flex-direction:column}
+  .lateral{align-self:stretch}
+  .foto{flex-basis:45%}
+  h1{font-size:1.6rem}
+}
+/* ===== Responsive: mòbil ===== */
+@media (max-width:480px){
+  .menu{flex-direction:column;width:100%;text-align:center}
+  .foto{flex-basis:100%}
+  .opcional{display:none}
+  .hero{padding:1.5rem 1rem}
+  h1{font-size:1.4rem}
+}
