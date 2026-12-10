@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Galeria d'imatges del portafoli">
+  <title>Galeria | Zaid Hannach - Portafoli ASIX</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="salta" href="#contingut">Salta al contingut</a>
+  <!-- Capçalera i menú de navegació comú a totes les pàgines -->
+  <header class="capcalera">
+    <div class="contenidor barra">
+      <a class="logo" href="index.html">Zaid<span>.</span>Hannach</a>
+      <nav aria-label="Menú principal"><ul class="menu"><li><a href="index.html">Inici</a></li><li><a href="sobre-mi.html">Sobre mi</a></li><li><a href="projectes.html">Projectes</a></li><li><a href="galeria.html" class="actiu" aria-current="page">Galeria</a></li><li><a href="contacte.html">Contacte</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="contingut" class="contenidor">
+    <h1>Galeria</h1>
+    <p>Imatges il·lustratives de l'entorn de treball. Passa el ratolí per sobre per veure el títol.</p>
+    <section class="galeria" aria-label="Galeria d'imatges">
+      <figure class="foto"><img src="imatges/servidor.jpg" alt="Passadís d'un centre de dades amb racks de servidors, cables blaus i llums verdes i blaves" loading="lazy"><figcaption>Servidor</figcaption></figure>
+      <figure class="foto"><img src="imatges/xarxa.jpg" alt="Diagrama d'una xarxa local: un switch connecta un servidor, tres portàtils i un router amb sortida a Internet" loading="lazy"><figcaption>Xarxa</figcaption></figure>
+      <figure class="foto"><img src="imatges/seguretat.jpg" alt="Escut lluminós blau amb un cadenat sobre un fons de circuits digitals" loading="lazy"><figcaption>Seguretat</figcaption></figure>
+      <figure class="foto"><img src="imatges/terminal.jpg" alt="Terminal de Linux amb les ordres apt update i systemctl status ssh" loading="lazy"><figcaption>Terminal</figcaption></figure>
+      <figure class="foto"><img src="imatges/docker.jpg" alt="Tres contenidors blaus sobre un portàtil amb el logotip de Docker a la pantalla" loading="lazy"><figcaption>Docker</figcaption></figure>
+      <figure class="foto"><img src="imatges/alertes.jpg" alt="Mòbil sobre una taula amb una alerta crítica de càrrega d'un servidor" loading="lazy"><figcaption>Alertes</figcaption></figure>
+    </section>
+  </main>
+  <!-- Peu de pàgina -->
+  <footer class="peu">
+    <div class="contenidor">
+      <p>&copy; 2026 Zaid Hannach &middot; CFGS ASIX &middot; Institut Eugeni d'Ors</p>
+      <p>Projecte M0373 RA2 P2 &middot; <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
