@@ -2,8 +2,8 @@
 
 Projecte M0373 RA2 P2 (CFGS ASIX, Institut Eugeni d'Ors). Lloc web de cinc pàgines amb HTML5, CSS3 i JavaScript.
 
-- **Lloc publicat:** https://USUARI.github.io/NOM-REPO/
-- **Repositori:** https://github.com/USUARI/NOM-REPO
+- **Lloc publicat:** https://zhannach-source.github.io/portfolio-web/
+- **Repositori:** https://github.com/zhannach-source/portfolio-web
 
 ## Accés
 Obre `index.html` en un navegador o visita l'enllaç de GitHub Pages.
